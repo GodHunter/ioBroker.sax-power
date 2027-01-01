@@ -265,7 +265,7 @@ npm run test:package
 
 ## License
 
-Copyright (c) 2026 GodHunter godhunter@posteo.de
+Copyright (c) 2026-2027 GodHunter godhunter@posteo.de
 
 MIT License
 
